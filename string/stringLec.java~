@@ -1,0 +1,13 @@
+  inport java.util.Scanner;
+  public class stringLec
+  {
+    public static void main(string[]args)
+    { 
+      scanner sc = new Sacnner(sustem.in);
+      string s1 = ("CSE123");
+      string s2 = sc.nextLine();
+      system.out.println(s2);
+        
+        
+    }
+  }

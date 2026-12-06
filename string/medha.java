@@ -6,8 +6,6 @@ public class medha{
   for(int i=0; i<s1.length(); i++){
     if(s1.charAt(i)>='a' && s1.codePointAt(i)<='z'){
       System.out.println(i+" "+s1.charAt(i));
-      
-  
   //System.out.println(s1.codePointAt(0));
  // char c='A';
   //System.out.println((int)c);

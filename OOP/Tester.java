@@ -1,19 +1,22 @@
-public class Tester
-{ 
-  public static void main(String[]args)
-  {
-    //classname variable = new classname()
-    Student s1 = new Student(); //object/instance1
-      Student s2 = new Student(); //object/instance2
-      s1.name = "Bob";
-        s1.id = "11";
-        s2.name = "carol";
-        s2.id = "33";
-      System.out.println(s1.name);
-    System.out.println(s1.id);
-    System.out.println(s2.name);
-    System.out.println(s2.id);
-    
-   
-  }
+public class Tester {
+
+    public static void main(String[] args) {
+        House h1 = new House();
+        h1.window = 6;
+        h1.door = 2;
+        House h2 = new House();
+        h2.window = 4;
+        h2.door = 2;
+        System.out.println("h1======");
+        h1.view();
+        System.out.println("h2======");
+        h2.view();
+        h1.increaseDoor(1);
+        System.out.println("h1======");
+        h1.view();
+        h2.increaseDoor(2);
+        System.out.println("h2======");
+        h2.view();
+    }
 }
+        

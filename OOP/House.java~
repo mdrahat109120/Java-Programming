@@ -1,0 +1,14 @@
+public class House {
+
+    public int window;//instance variable
+    public int door;//instance variable
+
+    //public void m1(int n1, String n2) {//instance method
+    //System.out.println(n1 + "M1 is working " + n2);
+    public void view() {//instance method
+
+        System.out.println(window+ "window");
+        System.out.println(door+"doors");
+    }
+
+}

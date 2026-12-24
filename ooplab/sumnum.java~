@@ -1,0 +1,20 @@
+impoart java.util.Scanner;
+public class sumnum
+{
+  public static void main(String[]args)
+  {
+    Scanner sc = new scanner(System.in);
+    int n,sum=0,digit;
+    System.out.println("enter an integer number:" );
+    n = sc.nextInt();
+    
+    while(n!=0)
+    {
+      digit = num%10;
+      sum = sum+digit;
+      n = n/10;
+    }
+    System.out.println("sum of digit ="+sum);
+  }
+}
+      

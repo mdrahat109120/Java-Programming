@@ -1,0 +1,28 @@
+import java.util.Scanner;
+public class task4lab3
+{
+  public static void main(String[]args)
+  {
+    Scanner sc = new Scanner(System.in);
+    int n,num,count=0,divisor=1;
+    System.out.println("enter an integer number:" );
+    num = sc.nextInt();
+    
+    while(temp!=0)
+    {
+      temp = temp/10;
+      count++;
+    }
+      for(int i=1 i<count;i++)
+      {
+        divisor = divisor*10;
+    }
+      while(divisor>0){
+        int digit = num/divisor;
+        System.out.println(digit+" ");
+        num = num%divisor;
+        divisor = divisor/10;
+      }
+  }
+}
+      
